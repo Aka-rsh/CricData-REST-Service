@@ -167,7 +167,6 @@ public class CricketPlayerService {
     }
     
 
-    // Add this helper method inside the Service class
     private Integer parseSafeInt(String val) {
         if (val == null || val.trim().isEmpty() || val.contains("*") || val.contains("+")) {
             // Clean data like "183*" or "50+" which are common in cricket stats

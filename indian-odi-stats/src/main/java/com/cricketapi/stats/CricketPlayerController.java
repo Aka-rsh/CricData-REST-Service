@@ -84,7 +84,6 @@ public class CricketPlayerController {
     
     @PutMapping("/bulk-update-2026")
     public ResponseEntity<ResponseStructure<String>> bulkUpdate() {
-        // Service ka method call karein jo List return karta hai
         List<CricketPlayer> updatedList = cricketPlayerService.bulkUpdateTo2026(); 
         
         ResponseStructure<String> structure = new ResponseStructure<>();
